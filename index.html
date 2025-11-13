@@ -4,9 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    
 </head>
 <body>
+    
+<footer class="marquee">
+  <div class="marquee__track">
+    <!-- Original content block replaced with sample notice -->
+    <div class="marquee__content">
+      <ul class="marquee__list">
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">This is a sample page made for proofreading the content.</h3>
+        </li>
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">The formatting and visuals may differ from the final version.</h3>
+        </li>
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">This was made for reviewing content while still in the design phase.</h3>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Duplicate for seamless loop -->
+    <div class="marquee__content">
+      <ul class="marquee__list">
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">This is a sample page made for proofreading the content.</h3>
+        </li>
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">The formatting and visuals may differ from the final version.</h3>
+        </li>
+        <li class="marquee__item marquee__item--text">
+          <h2 class="headin">This was made for reviewing content while still in the design phase.</h3>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+    <section class="container" id="learn36-overview">
+    
     <style>
+
+.headin {
+    color: red;
+}
+
+.p {
+  font-family: 'Poppins', sans-serif; /* ensures Poppins is used */
+  font-size: 17px;                     /* slightly bigger for easy reading */
+  line-height: 1.8;                    /* space between lines */
+  color: #555;                         /* softer dark color for paragraphs */
+  text-align: justify;                 /* nicely aligns both sides */
+  margin-bottom: 20px;                 /* space between paragraphs */
+}
+
+.heading {
+  color: #3499bf;      /* your new blue color */
+  font-size: 30px;     /* makes it a bit bigger */
+  text-align: left;    /* keeps it aligned to the left */
+  margin-top: 30px;    /* adds some space above the heading */
+  margin-bottom: 15px; /* space below the heading */
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+.container {
+  margin: 30px auto;     /* adds space on top/bottom and centers it */
+  padding: 20px;         /* adds space inside the section */
+  max-width: 1500px;     /* keeps content from being too wide */
+  background-color: #fff; /* optional: white background */
+  border-radius: 8px;     /* optional: rounded corners */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* optional soft shadow */
+}
+
 .card-container {
     display: flex;
     flex-wrap: wrap;
@@ -47,28 +119,175 @@
     height: 40px;
     object-fit: contain;
 }
+
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* -----------------------------------------------------
+   Basic Reset & Global Styles
+----------------------------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #faf9f6;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+}
+
+/* -----------------------------------------------------
+   Main Content Area (above the marquee)
+----------------------------------------------------- */
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.explanation {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #e9f7fe;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.bulleted {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  background-color: #fffbdd;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+.featured-note {
+  text-align: center;
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0 auto 1rem;
+  display: inline-block;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* -----------------------------------------------------
+   Marquee Structure (Footer)
+----------------------------------------------------- */
+
+/* The outer container — holds everything in place */
+.marquee {
+  position: relative;
+  width: 100%;
+  min-height: 8vh;
+  overflow: hidden;
+  background: #fff;
+  border-top: 3px solid #e9f7fe;
+  display: flex;
+  align-items: center;
+}
+
+/* The moving "track" that slides left to right */
+.marquee__track {
+  display: flex;
+  flex-shrink: 0;
+  white-space: nowrap;
+  animation: marquee-scroll 20s linear infinite;
+}
+
+/* Animation: moves the track smoothly across the screen */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Each block of repeated content (we duplicate it in HTML) */
+.marquee__content {
+  display: inline-flex;
+  flex-shrink: 0; /* Prevents shrinking */
+}
+
+/* The list and items inside the marquee */
+.marquee__list {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Base style for all items */
+.marquee__item {
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image-specific item */
+.marquee__item--image {
+  width: 8rem;
+}
+
+/* Image formatting */
+.marquee__item--image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Text item formatting */
+.marquee__item--text h3 {
+  font-size: 2rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
 </style>
-<section class="container" id="learn36-overview">
+
+
     <header class="page-header">
-        <h2>
+        <h2 class="heading">
             The 36th Annual General Meeting of the Lanka Education and Research Network (LEARN)
         </h2>
-        <p style="font-size:16px;text-align:justify;">
+        <p class="p" class="p" >
             The 36th Annual General Meeting (LEARN36) brought together university leaders, government representatives, researchers, and international partners to explore how digital transformation, artificial intelligence, and collaboration can strengthen Sri Lanka’s education and research community.
         </p>
-        <h2>
+        <h2 class="heading">
             About the Event
         </h2>
-        <p style="font-size:16px;text-align:justify;">
+        <p class="p" class="p" >
             LEARN36 served as a platform to review the organisation’s progress, share new initiatives, and set directions for the coming year. Discussions focused on AI literacy, data-driven research, and digital inclusion key areas shaping the country’s academic and research landscape. This year’s meeting also introduced two Working Groups designed to encourage collaboration across institutions.
         </p>
-        <p>
+        <p class="p" class="p" >
             &nbsp;
         </p>
         <!-- Flex container for horizontal cards -->
-        <div class="card-container">
+        <div class="card-container">  
             <!-- Card 1: LEARN36 AGM -->
-            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/142&apos;">
+            <div class="card" onclick="location.href='LEARN36–AnnualGeneralMeeting.html'">
                 <div class="icon-circle">
                     <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-target%20copy.png" alt="AGM Target Icon" width="512" height="512">
                 </div>
@@ -80,7 +299,7 @@
                 </div>
             </div>
             <!-- Card 2: WG1 – Agriculture Technology (AgroTec) -->
-            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/143&apos;">
+            <div class="card" onclick="location.href='WG1–AgricultureTechnologyAgroTec.html'">
                 <div class="icon-circle">
                     <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-green-technology%20copy.png" alt="WG1 AgroTec Icon" width="512" height="512">
                 </div>
@@ -92,7 +311,7 @@
                 </div>
             </div>
             <!-- Card 3: WG2 – Generative AI for Productivity -->
-            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/144&apos;">
+            <div class="card" onclick="location.href='WG2–GenerativeAIforProductivity.html'">
                 <div class="icon-circle">
                     <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-artificial%20copy.png" alt="WG2 Generative AI Icon" width="512" height="512">
                 </div>
@@ -109,20 +328,33 @@
         <h1>
             &nbsp;
         </h1>
-        <h1>
+        <h1 class="heading">
             Looking Ahead
         </h1>
-        <p style="font-size:16px;text-align:justify;">
+        <p class="p" class="p" >
             LEARN36 marked an important step in strengthening Sri Lanka’s academic network and setting the stage for collaborative digital research. With new working groups and nationwide AI literacy initiatives, LEARN continues to connect institutions, empower educators, and transform the way Sri Lanka learns and innovates.
         </p>
     </article>
 </section>
 
-<ul>
-  <li><a href="LEARN36–AnnualGeneralMeeting.html">Annual General Meeting</a></li>
-  <li><a href="WG1–AgricultureTechnologyAgroTec.html">Agriculture Technology</a></li>
-  <li><a href="WG2–GenerativeAIforProductivity.html">Generative AI for Productivity</a></li>
-</ul>
 
+</section>
+
+
+<div style="text-align: center; padding: 10px 20px 40px 20px;">
+  <p class="p" style="
+      color: red; 
+      font-size: 18px; 
+      max-width: 600px; 
+      margin: 0 auto;
+      text-align: center;
+      text-shadow: 0 0 3px rgba(255, 0, 0, 0.7);
+  ">
+    This is a sample page made for proofreading the content. The formatting and visuals may differ from the final version. This was made for reviewing content while still in the design phase.
+  </p>
+
+  </div>
+
+  
 </body>
 </html>
