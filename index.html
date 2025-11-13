@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+/* Card styling */
+.card {
+    cursor: pointer;
+    width: 320px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #ECECEC;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 20px;
+    text-align: center;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+/* Hover effect: pop-up */
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+}
+/* Red circle icons */
+.icon-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #b60144;
+}
+.icon-circle img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+</style>
+<section class="container" id="learn36-overview">
+    <header class="page-header">
+        <h2>
+            The 36th Annual General Meeting of the Lanka Education and Research Network (LEARN)
+        </h2>
+        <p style="font-size:16px;text-align:justify;">
+            The 36th Annual General Meeting (LEARN36) brought together university leaders, government representatives, researchers, and international partners to explore how digital transformation, artificial intelligence, and collaboration can strengthen Sri Lanka’s education and research community.
+        </p>
+        <h2>
+            About the Event
+        </h2>
+        <p style="font-size:16px;text-align:justify;">
+            LEARN36 served as a platform to review the organisation’s progress, share new initiatives, and set directions for the coming year. Discussions focused on AI literacy, data-driven research, and digital inclusion key areas shaping the country’s academic and research landscape. This year’s meeting also introduced two Working Groups designed to encourage collaboration across institutions.
+        </p>
+        <p>
+            &nbsp;
+        </p>
+        <!-- Flex container for horizontal cards -->
+        <div class="card-container">
+            <!-- Card 1: LEARN36 AGM -->
+            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/142&apos;">
+                <div class="icon-circle">
+                    <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-target%20copy.png" alt="AGM Target Icon" width="512" height="512">
+                </div>
+                <div style="color:#222;font-size:18px;margin-top:15px;">
+                    <strong>LEARN36 – Annual General Meeting</strong>
+                </div>
+                <div style="color:#555;font-size:14px;margin-top:10px;">
+                    Highlights, keynote sessions, and major outcomes from LEARN’s 36th Annual General Meeting.
+                </div>
+            </div>
+            <!-- Card 2: WG1 – Agriculture Technology (AgroTec) -->
+            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/143&apos;">
+                <div class="icon-circle">
+                    <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-green-technology%20copy.png" alt="WG1 AgroTec Icon" width="512" height="512">
+                </div>
+                <div style="color:#222;font-size:18px;margin-top:15px;">
+                    <strong>WG1 – Agriculture Technology (AgroTec)</strong>
+                </div>
+                <div style="color:#555;font-size:14px;margin-top:10px;">
+                    Learn how the AgroTec Working Group is driving digital innovation in Sri Lanka’s agriculture sector.
+                </div>
+            </div>
+            <!-- Card 3: WG2 – Generative AI for Productivity -->
+            <div class="card" onclick="location.href=&apos;https://www.ac.lk/node/144&apos;">
+                <div class="icon-circle">
+                    <img src="https://raw.githubusercontent.com/learnsri/AGM-images/main/new-artificial%20copy.png" alt="WG2 Generative AI Icon" width="512" height="512">
+                </div>
+                <div style="color:#222;font-size:18px;margin-top:15px;">
+                    <strong>WG2 – Generative AI for Productivity</strong>
+                </div>
+                <div style="color:#555;font-size:14px;margin-top:10px;">
+                    Discover how the GenAI Working Group applies AI to education, research, and institutional productivity.
+                </div>
+            </div>
+        </div>
+    </header>
+    <article>
+        <h1>
+            &nbsp;
+        </h1>
+        <h1>
+            Looking Ahead
+        </h1>
+        <p style="font-size:16px;text-align:justify;">
+            LEARN36 marked an important step in strengthening Sri Lanka’s academic network and setting the stage for collaborative digital research. With new working groups and nationwide AI literacy initiatives, LEARN continues to connect institutions, empower educators, and transform the way Sri Lanka learns and innovates.
+        </p>
+    </article>
+</section>
+</body>
+</html>
